@@ -1,14 +1,16 @@
 # Kyne Solutions (Kyne Parcel)
 
-> Kyne Solutions, also called Kyne Parcel, is an e-commerce logistics and delivery company in Lagos, Nigeria. Founded on 2 July 2019 by Mr. Adeitan Ogunmikan. Tagline: "Your E-commerce Logistics Bro". Services: order fulfillment, warehousing and same-day delivery for online vendors across all of Lagos State and Ogun State border towns.
+> Kyne Solutions, also called Kyne Parcel, is an order fulfillment and e-commerce logistics company in Nigeria (not an ordinary dispatch company). Founded in Lagos on 2 July 2019 by Mr. Adeitan Ogunmikan. Positioning: "Beyond Dispatch. Complete Order Fulfillment." Services: free warehousing, inventory management, order confirmation and processing, packaging, same-day last-mile delivery, cash on delivery and vendor remittance.
 
 ## Key facts
 - Founded: 2 July 2019, Lagos, Nigeria
 - Founder: Mr. Adeitan Ogunmikan
 - Customers: e-commerce vendors (social media sellers, online stores)
-- Services: order fulfillment, warehousing, same-day delivery
-- Coverage: all of Lagos (Ikeja, Lekki, Victoria Island, Ikoyi, Lagos Island, Ajah, Yaba, Surulere, Mushin, Oshodi and Isolo, Egbeda and Alimosho, Festac and Amuwo-Odofin, Apapa, Ojo, Agege, Ogba and Ifako-Ijaiye, Gbagada, Maryland and Anthony, Magodo and Ketu, Ikorodu) and Ogun border towns (Sango-Ota, Ifo and Akute, Mowe and Ibafo, Arepo, Agbara)
-- Strengths: consistency, wide delivery coverage, warehousing
+- Services: order fulfillment, free warehousing, inventory management, same-day delivery, cash on delivery
+- Pricing model: free warehousing; delivery fees only for successful deliveries; no failed-delivery charge; no return fee
+- Remittance: daily (within 24 hours), within 48 hours, or weekly, as agreed with each vendor
+- Coverage (active): Lagos (Ikeja, Lekki, Victoria Island, Ikoyi, Lagos Island, Ajah, Yaba, Surulere, Mushin, Oshodi and Isolo, Egbeda and Alimosho, Festac and Amuwo-Odofin, Apapa, Ojo, Agege, Ogba and Ifako-Ijaiye, Gbagada, Maryland and Anthony, Magodo and Ketu, Ikorodu) and Ogun border towns (Sango-Ota, Ifo and Akute, Mowe and Ibafo, Arepo, Agbara)
+- Coming soon: Abuja (Operations expected to start in January 2027.)
 - Booking platform: http://kyneparcel.com/
 - Phone: 0915 178 2751 (+2349151782751)
 - Email: kynesolutions@gmail.com
@@ -20,8 +22,11 @@
 - [About](https://www.kynesolutions.com/about.html)
 - [Services](https://www.kynesolutions.com/services.html)
 - [Order fulfillment](https://www.kynesolutions.com/services/order-fulfillment.html)
-- [Warehousing](https://www.kynesolutions.com/services/warehousing.html)
+- [Free warehousing](https://www.kynesolutions.com/services/warehousing.html)
+- [Inventory management](https://www.kynesolutions.com/services/inventory-management.html)
 - [Same-day delivery](https://www.kynesolutions.com/services/same-day-delivery.html)
+- [Cash on delivery](https://www.kynesolutions.com/services/cash-on-delivery.html)
+
 - [For vendors](https://www.kynesolutions.com/vendors.html)
 - [Coverage](https://www.kynesolutions.com/coverage.html)
 - [FAQ](https://www.kynesolutions.com/faq.html)
